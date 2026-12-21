@@ -12,6 +12,8 @@ id: cce0ec2a3e8aa039981d
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 こちらの記事は、[CUDOS構築記 Vol.3: CURの出力と集約先へのレプリケーション設定をする](https://qiita.com/masatomasato1224/items/998e89859aeed4db8c66)の続きです。

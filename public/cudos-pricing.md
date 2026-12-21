@@ -12,6 +12,8 @@ id: 206d52c29ea2e357e517
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 これまでCUDOSについての記事を書いてきましたが、今回は番外編としてCUDOSの運用費用について説明します。
