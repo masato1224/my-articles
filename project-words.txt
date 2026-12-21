@@ -13,3 +13,5 @@ techbooster
 tfstate
 useast
 docswell
+Toggl
+textlint
