@@ -1,5 +1,5 @@
 ---
-title: 高品質なスライド作成に挑戦した試行錯誤ログ 2026版
+title: デザイン苦手エンジニアのAIスライド作成 2026
 tags:
   - Claude
   - NotebookLM
@@ -17,7 +17,7 @@ ignorePublish: false
 
 この記事は、[Ateam LifeDesign Advent Calendar 2026](https://qiita.com/advent-calendar/2026/ateam-life-design) 22日目の記事になります。
 
-デザインセンスに自信のないエンジニアによる、AIで「カッコいいスライド」を作ろうとした奮闘記の**2026年版**です。
+デザインセンスに自信のないエンジニアが、AIで「カッコいいスライド」を作る話の**2026年版**です。
 
 去年は「[Gemini×HTMLで高品質なスライド作成に挑戦した試行錯誤ログ](https://qiita.com/masatomasato1224/items/bd7791434219b0e73b67)」で、Geminiと格闘しながらスライドを作りました。
 あれから1年。私には相変わらずデザインスキルがありません。センスもない。
