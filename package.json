@@ -32,5 +32,8 @@
       "yarn lint:text",
       "yarn lint:spell"
     ]
+  },
+  "dependencies": {
+    "@qiita/qiita-cli": "^1.13.0"
   }
 }
