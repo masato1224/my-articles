@@ -12,6 +12,8 @@ id: 311e890ade9b48700cbe
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 この記事は、[Ateam LifeDesign Advent Calendar 2024](https://qiita.com/advent-calendar/2024/ateam-life-design) 16日目の記事になります。

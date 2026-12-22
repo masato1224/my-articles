@@ -12,6 +12,8 @@ id: 998e89859aeed4db8c66
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 こちらの記事は、[CUDOS構築記 Vol.2: CURの集約先を作成する](https://qiita.com/masatomasato1224/items/015b4c9f5bdeaeeb5cf2)の続きです。

@@ -9,6 +9,8 @@ id: b75bdf89aada2dfdde54
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 この記事は[Ateam LifeDesign Advent Calendar 2023](https://qiita.com/advent-calendar/2023/ateam-life-design) 2023の21日目記事です
 
