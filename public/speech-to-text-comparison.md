@@ -7,8 +7,8 @@ tags:
   - GoogleCloud
   - 生成AI
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-24T07:27:29+09:00'
+id: 4783cb090e0716b45257
 organization_url_name: ateam-life-design
 slide: false
 ignorePublish: false
@@ -36,6 +36,10 @@ agreed_posting_campaign_term: false
 | GPT-6.3 Astra | 文字起こしも話者の区別も、いちばん正確。小さい声や重なった発話も拾う | 短い語を落としたり言い換えたりして、自然な文に整えてしまう。出力の形式に癖がある |
 | Speech-to-Text（Chirp 3） | 話者の区別が安定している。相槌や言いよどみまで細かく書き起こす | 固有名詞や造語を、同じ音の一般的な語に寄せる。フリートークでは、声の小さい話者の短い発話を落とす |
 | Amazon Transcribe | 台本読みなら、文字起こしの誤りは4.5%にとどまる。話者の取り違えは、AIの補正で減らせる | フリートークで、声の小さい話者の発話を多く落とす。短い発話の話者を取り違える |
+
+差分の詳細は、次のページで確かめられます。
+
+https://4-bb3d9f.publee.site/
 
 念のため、断っておきます。結果は、録音の環境、会話の内容、話者の数といった条件で変わります。料金や、対応する音声の形式といった制限も考慮していません。「このサービスを選ぶべきだ」と決めつけるものではありません。
 
@@ -99,8 +103,6 @@ agreed_posting_campaign_term: false
 | サービス | Amazon Transcribeのバッチ処理 | Speech-to-Text API v2 |
 | モデル | （指定できない） | Chirp 3 |
 | 言語 | ja-JP | ja-JP |
-
-<!-- TODO: Transcribeに入れた音声が、Speech-to-Textと同じファイルかを確認する -->
 
 ### 文字起こしの誤り率
 
@@ -194,8 +196,6 @@ Transcribeの弱点は、話者の取り違えでした。そこで、Transcribe
 ## 6. おまけ: GPT-6.3 Astraを試す
 
 同じ音声を、GPT-6.3 Astra（Medium）にも渡してみました。
-
-<!-- TODO: GPTへの音声の渡し方（アップロードかAPIか、プロンプト）を確認して書く -->
 
 | | 文字起こしの誤り率 | 話者の誤り率 |
 | --- | --- | --- |
